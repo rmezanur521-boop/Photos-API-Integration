@@ -1,0 +1,29 @@
+*, *::after, *::before{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+img{
+
+    max-width: 100%;
+    height: auto;
+}
+.image-content-item{
+    width: 96%;
+    padding: 20px;
+    border-radius: 5px;
+    background: #ddd;
+    box-shadow: 0 0 10px #ddd;
+    margin: 15px auto 0;
+}
+.image-content-item img{
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+.image-content-item p{
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
